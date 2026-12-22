@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<TestRun id="9a1814a1-7390-4121-9de0-f8f06adbcd4e" name="hurleyc@CHARLIESB1-PC 2011-03-03 23:11:48" runUser="CJSOFTSERV\hurleyc" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <TestSettings name="Local" id="2cedc09c-5ff2-4b3f-a418-e2ddbc7f194f">
+    <Description>These are default test settings for a local test run.</Description>
+    <Deployment enabled="false" runDeploymentRoot="hurleyc_CHARLIESB1-PC 2011-03-03 23_11_48">
+      <DeploymentItem filename="D:\MerLAN\Ping\bin\Debug\BS.Utilities.dll" />
+      <DeploymentItem filename="D:\MerLAN\MerLANLib\bin\Debug\MerLANLib.dll" />
+      <DeploymentItem filename="D:\MerLAN\OpenHardwareMonitorLib\Bin\Release\OpenHardwareMonitorLib.dll" />
+    </Deployment>
+    <Execution hostProcessPlatform="MSIL">
+      <TestTypeSpecific>
+        <UnitTestRunConfig testTypeId="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b">
+          <AssemblyResolution>
+            <TestDirectory useLoadContext="true" />
+          </AssemblyResolution>
+        </UnitTestRunConfig>
+      </TestTypeSpecific>
+      <AgentRule name="LocalMachineDefaultRole">
+      </AgentRule>
+    </Execution>
+  </TestSettings>
+  <Times creation="2011-03-03T23:11:48.1200120-05:00" queuing="2011-03-03T23:11:52.3588950-05:00" start="2011-03-03T23:11:52.6254536-05:00" finish="2011-03-03T23:13:36.0521946-05:00" />
+  <ResultSummary outcome="Error">
+    <Counters total="1" executed="1" error="0" failed="0" timeout="0" aborted="1" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" passed="0" completed="0" inProgress="0" pending="0" />
+    <RunInfos>
+      <RunInfo computerName="CHARLIESB1-PC" outcome="Error" timestamp="2011-03-03T23:13:36.0511925-05:00">
+        <Text>Test host process exited unexpectedly.</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+  <TestDefinitions>
+    <UnitTest name="Ping" storage="d:\merlan\testproject1\bin\debug\testproject1.dll" id="71e985b7-6e43-72fe-aa52-90cfa15da45b">
+      <Execution id="2d04e262-0d1a-425d-bf79-1e78a820a3c6" />
+      <TestMethod codeBase="D:/MerLAN/TestProject1/bin/Debug/TestProject1.DLL" adapterTypeName="Microsoft.VisualStudio.TestTools.TestTypes.Unit.UnitTestAdapter, Microsoft.VisualStudio.QualityTools.Tips.UnitTest.Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" className="TestProject1.UnitTest1, TestProject1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="Ping" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <TestEntries>
+    <TestEntry testId="71e985b7-6e43-72fe-aa52-90cfa15da45b" executionId="2d04e262-0d1a-425d-bf79-1e78a820a3c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <Results>
+    <UnitTestResult executionId="2d04e262-0d1a-425d-bf79-1e78a820a3c6" testId="71e985b7-6e43-72fe-aa52-90cfa15da45b" testName="Ping" computerName="CHARLIESB1-PC" duration="00:01:43.0238968" startTime="2011-03-03T23:11:53.0282978-05:00" endTime="2011-03-03T23:13:36.0521946-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Aborted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2d04e262-0d1a-425d-bf79-1e78a820a3c6">
+    </UnitTestResult>
+  </Results>
+</TestRun>

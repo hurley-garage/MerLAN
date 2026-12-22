@@ -1,0 +1,686 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MerLANLib</RootNamespace>
+    <AssemblyName>MerLANLib</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;WPF</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <NoWarn>1607</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE;WPF</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup />
+  <ItemGroup>
+    <Reference Include="Aga.Controls">
+      <HintPath>..\External\Aga.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Activation" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Dashboarding\BidirectionalDashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\BiDirectionalDial.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\BinaryDashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\ColorPoint.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\ColorPointCollection.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\DashboardValueChangedEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\DecadeVuMeter.xaml.cs">
+      <DependentUpon>DecadeVuMeter.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial180.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial180East.xaml.cs">
+      <DependentUpon>Dial180East.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial180North.xaml.cs">
+      <DependentUpon>Dial180North.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial180South.xaml.cs">
+      <DependentUpon>Dial180South.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial180West.xaml.cs">
+      <DependentUpon>Dial180West.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial360.xaml.cs">
+      <DependentUpon>Dial360.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90East.xaml.cs">
+      <DependentUpon>Dial90East.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90North.xaml.cs">
+      <DependentUpon>Dial90North.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90NorthEast.xaml.cs">
+      <DependentUpon>Dial90NorthEast.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90NorthWest.xaml.cs">
+      <DependentUpon>Dial90NorthWest.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90South.xaml.cs">
+      <DependentUpon>Dial90South.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90SouthEast.xaml.cs">
+      <DependentUpon>Dial90SouthEast.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90SouthWest.xaml.cs">
+      <DependentUpon>Dial90SouthWest.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Dial90West.xaml.cs">
+      <DependentUpon>Dial90West.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\DiamondSlider.xaml.cs">
+      <DependentUpon>DiamondSlider.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\FiveStarRanking.xaml.cs">
+      <DependentUpon>FiveStarRanking.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Knob360.xaml.cs">
+      <DependentUpon>Knob360.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\MatrixLedCharacter.xaml.cs">
+      <DependentUpon>MatrixLedCharacter.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\MatrixLedCharacterDefintions.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\MatrixLedMarquee.xaml.cs">
+      <DependentUpon>MatrixLedMarquee.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\MatrixScrollEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Odometer.xaml.cs">
+      <DependentUpon>Odometer.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\OdometerDigit.xaml.cs">
+      <DependentUpon>OdometerDigit.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\PerformanceMonitor.xaml.cs">
+      <DependentUpon>PerformanceMonitor.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\PlainThermometer.xaml.cs">
+      <DependentUpon>PlainThermometer.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\PlatformIndependentDashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\ProgressBar.xaml.cs">
+      <DependentUpon>ProgressBar.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\RoundLed.xaml.cs">
+      <DependentUpon>RoundLed.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\Scale.xaml.cs">
+      <DependentUpon>Scale.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\SixteenSegmentLED.xaml.cs">
+      <DependentUpon>SixteenSegmentLED.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\TickCross.xaml.cs">
+      <DependentUpon>TickCross.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dashboarding\WallThermometer.xaml.cs">
+      <DependentUpon>WallThermometer.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ComputerProxy.cs" />
+    <Compile Include="MyPing.cs" />
+    <Compile Include="HardwareMonitor\Collections\IReadOnlyArray.cs" />
+    <Compile Include="HardwareMonitor\Collections\ListSet.cs" />
+    <Compile Include="HardwareMonitor\Collections\ReadOnlyArray.cs" />
+    <Compile Include="HardwareMonitor\Hardware\ATI\ADL.cs" />
+    <Compile Include="HardwareMonitor\Hardware\ATI\ATIGPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\ATI\ATIGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Computer.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Control.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\AMD0FCPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\AMD10CPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\AMDCPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\CPUGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\CPUID.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\CPULoad.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\GenericCPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\CPU\IntelCPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Hardware.cs" />
+    <Compile Include="HardwareMonitor\Hardware\HDD\HDD.cs" />
+    <Compile Include="HardwareMonitor\Hardware\HDD\HDDGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\HDD\SMART.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Heatmaster\Heatmaster.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Heatmaster\HeatmasterGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\HexStringArray.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IComputer.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IControl.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Identifier.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IElement.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IHardware.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IOControlCode.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IParameter.cs" />
+    <Compile Include="HardwareMonitor\Hardware\ISensor.cs" />
+    <Compile Include="HardwareMonitor\Hardware\ISettings.cs" />
+    <Compile Include="HardwareMonitor\Hardware\IVisitor.cs" />
+    <Compile Include="HardwareMonitor\Hardware\KernelDriver.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\Chip.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\F718XX.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\ISuperIO.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\IT87XX.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\LMSensors.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\LPCIO.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\NCT677X.cs" />
+    <Compile Include="HardwareMonitor\Hardware\LPC\W836XX.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Mainboard\Mainboard.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Mainboard\MainboardGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Mainboard\Manufacturer.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Mainboard\Model.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Mainboard\SMBIOS.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Mainboard\SuperIOHardware.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Nvidia\NVAPI.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Nvidia\NvidiaGPU.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Nvidia\NvidiaGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Opcode.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Parameter.cs" />
+    <Compile Include="HardwareMonitor\Hardware\PInvokeDelegateFactory.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Ring0.cs" />
+    <Compile Include="HardwareMonitor\Hardware\Sensor.cs" />
+    <Compile Include="HardwareMonitor\Hardware\SensorVisitor.cs" />
+    <Compile Include="HardwareMonitor\Hardware\TBalancer\FTD2XX.cs" />
+    <Compile Include="HardwareMonitor\Hardware\TBalancer\TBalancer.cs" />
+    <Compile Include="HardwareMonitor\Hardware\TBalancer\TBalancerGroup.cs" />
+    <Compile Include="HardwareMonitor\Hardware\ThreadAffinity.cs" />
+    <Compile Include="HardwareMonitor\PersistentSettings.cs" />
+    <Compile Include="HardwareMonitor\UpdateVisitor.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonBinaryType.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonBinaryWriter.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonObjectId.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonReader.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonToken.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonType.cs" />
+    <Compile Include="Newtonsoft.Json\Bson\BsonWriter.cs" />
+    <Compile Include="Newtonsoft.Json\ConstructorHandling.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\BinaryConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\BsonObjectIdConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\CustomCreationConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\DataSetConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\DataTableConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\DateTimeConverterBase.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\EntityKeyMemberConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\IsoDateTimeConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\JavaScriptDateTimeConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\JsonDateTimeSerializationMode.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\KeyValuePairConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\RegexConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\StringEnumConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Converters\XmlNodeConverter.cs" />
+    <Compile Include="Newtonsoft.Json\DefaultValueHandling.cs" />
+    <Compile Include="Newtonsoft.Json\FormatterAssemblyStyle.cs" />
+    <Compile Include="Newtonsoft.Json\IJsonLineInfo.cs" />
+    <Compile Include="Newtonsoft.Json\JsonArrayAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\JsonContainerAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\JsonConvert.cs" />
+    <Compile Include="Newtonsoft.Json\JsonConverter.cs" />
+    <Compile Include="Newtonsoft.Json\JsonConverterAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\JsonConverterCollection.cs" />
+    <Compile Include="Newtonsoft.Json\JsonIgnoreAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\JsonObjectAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\JsonPropertyAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\JsonReader.cs" />
+    <Compile Include="Newtonsoft.Json\JsonReaderException.cs" />
+    <Compile Include="Newtonsoft.Json\JsonSerializationException.cs" />
+    <Compile Include="Newtonsoft.Json\JsonSerializer.cs" />
+    <Compile Include="Newtonsoft.Json\JsonSerializerSettings.cs" />
+    <Compile Include="Newtonsoft.Json\JsonTextReader.cs" />
+    <Compile Include="Newtonsoft.Json\JsonTextWriter.cs" />
+    <Compile Include="Newtonsoft.Json\JsonToken.cs" />
+    <Compile Include="Newtonsoft.Json\JsonValidatingReader.cs" />
+    <Compile Include="Newtonsoft.Json\JsonWriter.cs" />
+    <Compile Include="Newtonsoft.Json\JsonWriterException.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\ComponentModel\JPropertyDescriptor.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\Extensions.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\IJEnumerable.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JArray.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JConstructor.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JContainer.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JEnumerable.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JObject.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JPath.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JProperty.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JRaw.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JToken.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JTokenEqualityComparer.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JTokenReader.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JTokenType.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JTokenWriter.cs" />
+    <Compile Include="Newtonsoft.Json\Linq\JValue.cs" />
+    <Compile Include="Newtonsoft.Json\MemberSerialization.cs" />
+    <Compile Include="Newtonsoft.Json\MissingMemberHandling.cs" />
+    <Compile Include="Newtonsoft.Json\NullValueHandling.cs" />
+    <Compile Include="Newtonsoft.Json\ObjectCreationHandling.cs" />
+    <Compile Include="Newtonsoft.Json\PreserveReferencesHandling.cs" />
+    <Compile Include="Newtonsoft.Json\ReferenceLoopHandling.cs" />
+    <Compile Include="Newtonsoft.Json\Required.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\Extensions.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchema.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaBuilder.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaConstants.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaException.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaGenerator.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaModel.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaModelBuilder.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaNode.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaNodeCollection.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaResolver.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaType.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\JsonSchemaWriter.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\UndefinedSchemaIdHandling.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\ValidationEventArgs.cs" />
+    <Compile Include="Newtonsoft.Json\Schema\ValidationEventHandler.cs" />
+    <Compile Include="Newtonsoft.Json\SerializationBinder.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\CachedAttributeGetter.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\CamelCasePropertyNamesContractResolver.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\DefaultContractResolver.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\DefaultReferenceResolver.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\DefaultSerializationBinder.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\DynamicValueProvider.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\ErrorContext.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\ErrorEventArgs.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\IContractResolver.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\IReferenceResolver.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\IValueProvider.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonArrayContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonDictionaryContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonDynamicContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonFormatterConverter.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonISerializableContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonLinqContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonObjectContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonPrimitiveContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonProperty.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonPropertyCollection.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonSerializerInternalBase.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonSerializerInternalReader.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonSerializerInternalWriter.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonSerializerProxy.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonStringContract.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\JsonTypeReflector.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\LateBoundMetadataTypeAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\ObjectConstructor.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\OnErrorAttribute.cs" />
+    <Compile Include="Newtonsoft.Json\Serialization\ReflectionValueProvider.cs" />
+    <Compile Include="Newtonsoft.Json\StreamingContext.cs" />
+    <Compile Include="Newtonsoft.Json\TypeNameHandling.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\Base64Encoder.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\BidirectionalDictionary.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\CollectionUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\CollectionWrapper.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ConvertUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DateTimeUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DictionaryWrapper.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DynamicProxy.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DynamicProxyMetaObject.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DynamicReflectionDelegateFactory.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DynamicUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\DynamicWrapper.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\EnumUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\EnumValue.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\EnumValues.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ILGeneratorExtensions.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\JavaScriptUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\LateBoundReflectionDelegateFactory.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ListWrapper.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\MathUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\MethodCall.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\MiscellaneousUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ReflectionDelegateFactory.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ReflectionUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\StringBuffer.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\StringUtils.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ThreadSafeStore.cs" />
+    <Compile Include="Newtonsoft.Json\Utilities\ValidationUtils.cs" />
+    <Compile Include="Ping\Constants.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Enums\InternetConnectionStateType.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Enums\PingResponseType.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Event Args\PingCompletedEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Event Args\PingErrorEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Event Args\PingResponseEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Event Args\PingStartedEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\IcmpPacket.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\NetworkUtilities.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Ping.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Ping\PingResponse.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ping\Validation.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Ping\Ping.resx">
+      <DependentUpon>Ping.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Dashboarding\ClassDiagram1.cd" />
+    <None Include="Dashboarding\ExtraDocs\Bidirection.aml" />
+    <None Include="Dashboarding\ExtraDocs\BooleanControls.aml" />
+    <None Include="Dashboarding\ExtraDocs\Content Layout.content" />
+    <None Include="Dashboarding\ExtraDocs\Dials.aml" />
+    <None Include="Dashboarding\ExtraDocs\ScrollingLedMarquee.aml" />
+    <None Include="Dashboarding\ExtraDocs\SixteenSegmentLED.aml" />
+    <None Include="Dashboarding\ExtraDocs\Sliders.aml" />
+    <None Include="Dashboarding\ExtraDocs\Welcome.aml" />
+    <None Include="Dashboarding\Help\Documentation.chm" />
+    <None Include="Dashboarding\Migrated rules for Codeplex.Dashboarding.ruleset" />
+    <None Include="Dashboarding\NewSandcastle.shfbproj" />
+    <None Include="Newtonsoft.Json\Dynamic.snk" />
+    <None Include="Newtonsoft.Json\Newtonsoft.Json.ruleset" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings1.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="HardwareMonitor\Hardware\WinRing0.sys" />
+    <EmbeddedResource Include="HardwareMonitor\Hardware\WinRing0x64.sys" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Dashboarding\images\BidirectionalDashboard\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Dashboarding\DecadeVuMeter.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial180East.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial180North.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial180South.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial180West.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial360.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90East.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90North.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90NorthEast.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90NorthWest.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90South.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90SouthEast.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90SouthWest.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Dial90West.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\DiamondSlider.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\FiveStarRanking.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Knob360.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\MatrixLedCharacter.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\MatrixLedMarquee.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Odometer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\OdometerDigit.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\PerformanceMonitor.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\PlainThermometer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\ProgressBar.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\RoundLed.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\Scale.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\SixteenSegmentLED.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\TickCross.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Dashboarding\WallThermometer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Dashboarding\odometerStrip.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Dashboarding\Dashboarding\DecadeVuMeter.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial180East.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial180North.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial180South.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial180West.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial360.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial90NorthEast.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial90NorthWest.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial90SouthEast.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial90SouthWe-st.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Dial90SouthWest.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\DiamondSlider.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\FiveStarRanking.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Knob360.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\MatrixLedCharacter.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\MatrixLedMarquee.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\Odometer.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\OdometerDigit.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\PerformanceMonitor.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\PlainThermometer.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\ProgressBar.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\RoundLed.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\SixteenSegmentLED.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\TickCross.Icon.png" />
+    <EmbeddedResource Include="Dashboarding\Dashboarding\WallThermometer.Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Dashboarding\ExtraDocs\images\f001_allControls.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f002_Dial360MinMaxAndFormat.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f003_PetrolGauge.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f004_facecolor.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f005_facteTextVisibility.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f006_FaceTextColor.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f007_minAndMax.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f008_AllDials.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f009_Plai+nMat.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f010_ColoredMat.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f011_justMat.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f012_AllCharsMat.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f014_allBidirectional.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f015_DiamondSlider.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f016_FiveStar.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f017_progressBar.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f019_DiamondSlider.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f020_DiamodSliderColors.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f021_ThermsPlain.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f022_plainMerc.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f023_16Seg.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\f024_16SegColors.png" />
+    <Content Include="Dashboarding\ExtraDocs\images\fg018_ProgressBarColors.png" />
+    <Content Include="Newtonsoft.Json\Newtonsoft.Json.csproj" />
+    <Content Include="Newtonsoft.Json\Newtonsoft.Json.Net20.csproj" />
+    <Content Include="Newtonsoft.Json\Newtonsoft.Json.Net35.csproj" />
+    <Content Include="Newtonsoft.Json\Newtonsoft.Json.Silverlight.csproj" />
+    <Content Include="Newtonsoft.Json\Newtonsoft.Json.WindowsPhone.csproj" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

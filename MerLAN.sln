@@ -1,0 +1,104 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerLAN", "MerLAN\MerLAN.csproj", "{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{526DC11F-015D-4DE3-B535-528CCAE097F1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{36D384F5-2735-4129-A5A2-80D2B0CC3A6E}"
+	ProjectSection(SolutionItems) = preProject
+		Local.testsettings = Local.testsettings
+		MerLAN.vsmdi = MerLAN.vsmdi
+		Readme.txt = Readme.txt
+		TraceAndTestImpact.testsettings = TraceAndTestImpact.testsettings
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerLANPrey", "MerLANPrey\MerLANPrey.csproj", "{5B91C3BC-89A6-49EE-AEB6-D704135168C8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Licences", "Licences", "{B4B3C7B8-5F67-405C-8FFF-7429DEECAE51}"
+	ProjectSection(SolutionItems) = preProject
+		Licenses\Aga.Controls.License.txt = Licenses\Aga.Controls.License.txt
+		Licenses\LICENSE = Licenses\LICENSE
+		Licenses\OpenHardwareMonitor.License.txt = Licenses\OpenHardwareMonitor.License.txt
+		Licenses\WinRing0.License.txt = Licenses\WinRing0.License.txt
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "External", "External", "{F08C87AB-E339-4481-BA19-163E43D9EEDB}"
+	ProjectSection(SolutionItems) = preProject
+		External\Aga.Controls.dll = External\Aga.Controls.dll
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerLANLib", "MerLANLib\MerLANLib.csproj", "{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}"
+EndProject
+Global
+	GlobalSection(TestCaseManagementSettings) = postSolution
+		CategoryFile = MerLAN.vsmdi
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|Win32 = Debug|Win32
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|Win32 = Release|Win32
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|Win32.ActiveCfg = Debug|x86
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|x86.ActiveCfg = Debug|x86
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Debug|x86.Build.0 = Debug|x86
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|Win32.ActiveCfg = Release|x86
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|x86.ActiveCfg = Release|x86
+		{91F2965B-9EE9-4B1B-B3E6-674F86EDBCA2}.Release|x86.Build.0 = Release|x86
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Debug|Win32.ActiveCfg = Debug|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Release|Win32.ActiveCfg = Release|Any CPU
+		{526DC11F-015D-4DE3-B535-528CCAE097F1}.Release|x86.ActiveCfg = Release|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|Win32.ActiveCfg = Debug|x86
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|x86.ActiveCfg = Debug|x86
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Debug|x86.Build.0 = Debug|x86
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|Win32.ActiveCfg = Release|x86
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|x86.ActiveCfg = Release|x86
+		{5B91C3BC-89A6-49EE-AEB6-D704135168C8}.Release|x86.Build.0 = Release|x86
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Debug|Win32.ActiveCfg = Debug|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Release|Win32.ActiveCfg = Release|Any CPU
+		{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}.Release|x86.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

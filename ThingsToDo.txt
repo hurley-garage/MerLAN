@@ -1,0 +1,10 @@
+- OK so next comes the car guages and user configurations of everything.
+ - Then running a program/shutdown under certain conditions.
+ - Then comes PC HARD Drive monitoring
+ - Then comes PC Memory monitoring
+ - Then comes PC Folding monitoring
+ - Then comes process monitoring
+ - Then comes control features
+ 
+ping/.device monitoring
+telnet/SSH into for status

@@ -1,0 +1,505 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8935A71F-02C0-4A81-AD21-CDBC5FEF75B3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MerLANLib</RootNamespace>
+    <AssemblyName>MerLANLib</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;WPF</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <NoWarn>1607</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE;WPF</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup />
+  <ItemGroup>
+    <Reference Include="Aga.Controls">
+      <HintPath>..\External\Aga.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Codeplex.Dashboarding\BidirectionalDashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\BiDirectionalDial.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\BinaryDashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\ColorPoint.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\ColorPointCollection.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\DashboardValueChangedEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\DecadeVuMeter.xaml.cs">
+      <DependentUpon>DecadeVuMeter.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial180.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial180East.xaml.cs">
+      <DependentUpon>Dial180East.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial180North.xaml.cs">
+      <DependentUpon>Dial180North.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial180South.xaml.cs">
+      <DependentUpon>Dial180South.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial180West.xaml.cs">
+      <DependentUpon>Dial180West.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial360.xaml.cs">
+      <DependentUpon>Dial360.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90East.xaml.cs">
+      <DependentUpon>Dial90East.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90North.xaml.cs">
+      <DependentUpon>Dial90North.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90NorthEast.xaml.cs">
+      <DependentUpon>Dial90NorthEast.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90NorthWest.xaml.cs">
+      <DependentUpon>Dial90NorthWest.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90South.xaml.cs">
+      <DependentUpon>Dial90South.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90SouthEast.xaml.cs">
+      <DependentUpon>Dial90SouthEast.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90SouthWest.xaml.cs">
+      <DependentUpon>Dial90SouthWest.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Dial90West.xaml.cs">
+      <DependentUpon>Dial90West.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\DiamondSlider.xaml.cs">
+      <DependentUpon>DiamondSlider.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\FiveStarRanking.xaml.cs">
+      <DependentUpon>FiveStarRanking.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Knob360.xaml.cs">
+      <DependentUpon>Knob360.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\MatrixLedCharacter.xaml.cs">
+      <DependentUpon>MatrixLedCharacter.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\MatrixLedCharacterDefintions.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\MatrixLedMarquee.xaml.cs">
+      <DependentUpon>MatrixLedMarquee.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\MatrixScrollEventArgs.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Odometer.xaml.cs">
+      <DependentUpon>Odometer.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\OdometerDigit.xaml.cs">
+      <DependentUpon>OdometerDigit.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\PerformanceMonitor.xaml.cs">
+      <DependentUpon>PerformanceMonitor.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\PlainThermometer.xaml.cs">
+      <DependentUpon>PlainThermometer.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\PlatformIndependentDashboard.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\ProgressBar.xaml.cs">
+      <DependentUpon>ProgressBar.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\RoundLed.xaml.cs">
+      <DependentUpon>RoundLed.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\Scale.xaml.cs">
+      <DependentUpon>Scale.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\SixteenSegmentLED.xaml.cs">
+      <DependentUpon>SixteenSegmentLED.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\TickCross.xaml.cs">
+      <DependentUpon>TickCross.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Codeplex.Dashboarding\WallThermometer.xaml.cs">
+      <DependentUpon>WallThermometer.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ComputerProxy.cs" />
+    <Compile Include="MyPing.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Collections\IReadOnlyArray.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Collections\ListSet.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Collections\ReadOnlyArray.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\ATI\ADL.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\ATI\ATIGPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\ATI\ATIGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Computer.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Control.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\AMD0FCPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\AMD10CPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\AMDCPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\CPUGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\CPUID.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\CPULoad.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\GenericCPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\CPU\IntelCPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Hardware.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\HDD\HDD.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\HDD\HDDGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\HDD\SMART.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Heatmaster\Heatmaster.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Heatmaster\HeatmasterGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\HexStringArray.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IComputer.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IControl.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Identifier.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IElement.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IHardware.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IOControlCode.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IParameter.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\ISensor.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\ISettings.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\IVisitor.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\KernelDriver.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\Chip.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\F718XX.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\ISuperIO.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\IT87XX.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\LMSensors.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\LPCIO.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\NCT677X.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\LPC\W836XX.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Mainboard\Mainboard.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Mainboard\MainboardGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Mainboard\Manufacturer.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Mainboard\Model.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Mainboard\SMBIOS.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Mainboard\SuperIOHardware.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Nvidia\NVAPI.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Nvidia\NvidiaGPU.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Nvidia\NvidiaGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Opcode.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Parameter.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\PInvokeDelegateFactory.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Ring0.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\Sensor.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\SensorVisitor.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\TBalancer\FTD2XX.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\TBalancer\TBalancer.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\TBalancer\TBalancerGroup.cs" />
+    <Compile Include="OpenHardwareMonitorLib\Hardware\ThreadAffinity.cs" />
+    <Compile Include="OpenHardwareMonitorLib\PersistentSettings.cs" />
+    <Compile Include="OpenHardwareMonitorLib\UpdateVisitor.cs" />
+    <Compile Include="Ping\Constants.cs" />
+    <Compile Include="Ping\Enums\InternetConnectionStateType.cs" />
+    <Compile Include="Ping\Enums\PingResponseType.cs" />
+    <Compile Include="Ping\Event Args\PingCompletedEventArgs.cs" />
+    <Compile Include="Ping\Event Args\PingErrorEventArgs.cs" />
+    <Compile Include="Ping\Event Args\PingResponseEventArgs.cs" />
+    <Compile Include="Ping\Event Args\PingStartedEventArgs.cs" />
+    <Compile Include="Ping\IcmpPacket.cs" />
+    <Compile Include="Ping\NetworkUtilities.cs" />
+    <Compile Include="Ping\Ping.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Ping\PingResponse.cs" />
+    <Compile Include="Ping\Validation.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Ping\Ping.resx">
+      <DependentUpon>Ping.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Codeplex.Dashboarding\ClassDiagram1.cd" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\Bidirection.aml" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\BooleanControls.aml" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\Content Layout.content" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\Dials.aml" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\ScrollingLedMarquee.aml" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\SixteenSegmentLED.aml" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\Sliders.aml" />
+    <None Include="Codeplex.Dashboarding\ExtraDocs\Welcome.aml" />
+    <None Include="Codeplex.Dashboarding\Help\Documentation.chm" />
+    <None Include="Codeplex.Dashboarding\Migrated rules for Codeplex.Dashboarding.ruleset" />
+    <None Include="Codeplex.Dashboarding\NewSandcastle.shfbproj" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings1.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="OpenHardwareMonitorLib\Hardware\WinRing0.sys" />
+    <EmbeddedResource Include="OpenHardwareMonitorLib\Hardware\WinRing0x64.sys" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Codeplex.Dashboarding\images\BidirectionalDashboard\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Codeplex.Dashboarding\DecadeVuMeter.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial180East.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial180North.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial180South.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial180West.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial360.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90East.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90North.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90NorthEast.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90NorthWest.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90South.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90SouthEast.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90SouthWest.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Dial90West.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\DiamondSlider.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\FiveStarRanking.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Knob360.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\MatrixLedCharacter.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\MatrixLedMarquee.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Odometer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\OdometerDigit.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\PerformanceMonitor.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\PlainThermometer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\ProgressBar.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\RoundLed.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\Scale.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\SixteenSegmentLED.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\TickCross.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Codeplex.Dashboarding\WallThermometer.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Codeplex.Dashboarding\odometerStrip.png" />
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\DecadeVuMeter.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial180East.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial180North.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial180South.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial180West.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial360.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial90NorthEast.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial90NorthWest.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial90SouthEast.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial90SouthWe-st.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Dial90SouthWest.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\DiamondSlider.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\FiveStarRanking.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Knob360.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\MatrixLedCharacter.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\MatrixLedMarquee.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\Odometer.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\OdometerDigit.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\PerformanceMonitor.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\PlainThermometer.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\ProgressBar.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\RoundLed.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\SixteenSegmentLED.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\TickCross.Icon.png" />
+    <EmbeddedResource Include="Codeplex.Dashboarding\Codeplex.Dashboarding\WallThermometer.Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f001_allControls.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f002_Dial360MinMaxAndFormat.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f003_PetrolGauge.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f004_facecolor.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f005_facteTextVisibility.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f006_FaceTextColor.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f007_minAndMax.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f008_AllDials.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f009_Plai+nMat.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f010_ColoredMat.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f011_justMat.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f012_AllCharsMat.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f014_allBidirectional.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f015_DiamondSlider.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f016_FiveStar.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f017_progressBar.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f019_DiamondSlider.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f020_DiamodSliderColors.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f021_ThermsPlain.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f022_plainMerc.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f023_16Seg.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\f024_16SegColors.png" />
+    <Content Include="Codeplex.Dashboarding\ExtraDocs\images\fg018_ProgressBarColors.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

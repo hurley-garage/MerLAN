@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<TestRun id="b2c96634-e454-489b-ad5b-23054e356d33" name="hurleyc@CHARLIESB1-PC 2011-03-04 19:41:35" runUser="CJSOFTSERV\hurleyc" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <TestSettings name="Local" id="2cedc09c-5ff2-4b3f-a418-e2ddbc7f194f">
+    <Description>These are default test settings for a local test run.</Description>
+    <Deployment enabled="false" runDeploymentRoot="hurleyc_CHARLIESB1-PC 2011-03-04 19_41_35">
+      <DeploymentItem filename="D:\MerLAN\MerLANLib\bin\Debug\MerLANLib.dll" />
+    </Deployment>
+    <Execution hostProcessPlatform="MSIL">
+      <TestTypeSpecific>
+        <UnitTestRunConfig testTypeId="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b">
+          <AssemblyResolution>
+            <TestDirectory useLoadContext="true" />
+          </AssemblyResolution>
+        </UnitTestRunConfig>
+      </TestTypeSpecific>
+      <AgentRule name="LocalMachineDefaultRole">
+      </AgentRule>
+    </Execution>
+  </TestSettings>
+  <Times creation="2011-03-04T19:41:35.4459121-05:00" queuing="2011-03-04T19:41:40.2450568-05:00" start="2011-03-04T19:41:40.4704393-05:00" finish="2011-03-04T19:41:53.8010629-05:00" />
+  <ResultSummary outcome="Error">
+    <Counters total="1" executed="1" error="0" failed="0" timeout="0" aborted="1" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" passed="0" completed="0" inProgress="0" pending="0" />
+    <RunInfos>
+      <RunInfo computerName="CHARLIESB1-PC" outcome="Error" timestamp="2011-03-04T19:41:53.8000612-05:00">
+        <Text>Test host process exited unexpectedly.</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+  <TestDefinitions>
+    <UnitTest name="TestMethod2" storage="d:\merlan\testproject1\bin\debug\testproject1.dll" id="9381223e-8095-9777-a0c7-26043045171c">
+      <Execution id="d047a85d-fa51-4afd-92eb-33ceb6da0425" />
+      <TestMethod codeBase="D:/MerLAN/TestProject1/bin/Debug/TestProject1.DLL" adapterTypeName="Microsoft.VisualStudio.TestTools.TestTypes.Unit.UnitTestAdapter, Microsoft.VisualStudio.QualityTools.Tips.UnitTest.Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" className="TestProject1.UnitTest1, TestProject1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" name="TestMethod2" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <TestEntries>
+    <TestEntry testId="9381223e-8095-9777-a0c7-26043045171c" executionId="d047a85d-fa51-4afd-92eb-33ceb6da0425" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <Results>
+    <UnitTestResult executionId="d047a85d-fa51-4afd-92eb-33ceb6da0425" testId="9381223e-8095-9777-a0c7-26043045171c" testName="TestMethod2" computerName="CHARLIESB1-PC" duration="00:00:13.1132547" startTime="2011-03-04T19:41:40.6878082-05:00" endTime="2011-03-04T19:41:53.8010629-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Aborted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d047a85d-fa51-4afd-92eb-33ceb6da0425">
+    </UnitTestResult>
+  </Results>
+</TestRun>

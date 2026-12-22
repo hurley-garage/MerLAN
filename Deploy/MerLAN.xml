@@ -1,0 +1,312 @@
+<Config>
+  <Computers>
+    <Computer ip="192.168.1.62" name="CHARLIE-PC2" canvasleft="520" canvastop="5" height="23" width="NaN" enabled="True">
+      <Hardwares>
+        <Hardware identifier="/mainboard" name="ASUS P6T6 WS REVOLUTION" enabled="False" />
+        <Hardware identifier="/intelcpu/0" name="Intel Core i7 965" canvasleft="154" canvastop="30" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/intelcpu/0/load/1" name="CPU Core #1" canvasleft="45" canvastop="30" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/2" name="CPU Core #2" canvasleft="296" canvastop="30" height="102" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/3" name="CPU Core #3" canvasleft="45" canvastop="120" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/4" name="CPU Core #4" canvasleft="296" canvastop="120" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/0" name="CPU Total" canvasleft="138" canvastop="55" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/0" name="CPU Core #1" canvasleft="5" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/1" name="CPU Core #2" canvasleft="25" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/2" name="CPU Core #3" canvasleft="380" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/3" name="CPU Core #4" canvasleft="400" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/clock/1" name="CPU Core #1" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="55" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/2" name="CPU Core #2" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="75" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/3" name="CPU Core #3" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="95" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/4" name="CPU Core #4" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="115" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/0" name="Bus Speed" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="135" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/0" name="NVIDIA GeForce GTS 450" canvasleft="630" canvastop="30" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/0/temperature/0" name="GPU Core" canvasleft="860" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/fan/0" name="GPU" canvasleft="580" canvastop="55" height="135" width="38" visualsensortype="MerLANLib.Dashboarding.DecadeVuMeter" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="55" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="75" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="95" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/0" name="GPU Core" canvasleft="618" canvastop="55" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="115" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="135" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/control/0" name="GPU Fan" canvasleft="778" canvastop="50" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="155" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/hdd/0" name="INTEL SSDSA2M080G2GC" canvasleft="414" canvastop="194" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/hdd/0/level/0" name="Remaining life" tb.height="23" tb.width="NaN" tb.canvasleft="414" tb.canvastop="214" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+      </Hardwares>
+    </Computer>
+    <Computer ip="192.168.1.76" name="CHARLIE-SR2" canvasleft="1000" canvastop="230" height="23" width="NaN" enabled="True">
+      <Hardwares>
+        <Hardware identifier="/mainboard" name="EVGA EVGA Classified SR-2" enabled="False" />
+        <Hardware identifier="/intelcpu/0" name="Intel Xeon X5680" canvasleft="97" canvastop="250" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/intelcpu/0/load/1" name="CPU Core #1" canvasleft="2" canvastop="270" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/2" name="CPU Core #2" canvasleft="98" canvastop="270" height="100" width="137" visualsensortype="MerLANLib.Dashboarding.Dial90North" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/3" name="CPU Core #3" canvasleft="226" canvastop="270" height="102" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/4" name="CPU Core #4" canvasleft="2" canvastop="500" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/5" name="CPU Core #5" canvasleft="98" canvastop="510" height="100" width="137" visualsensortype="MerLANLib.Dashboarding.Dial90South" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/6" name="CPU Core #6" canvasleft="226" canvastop="500" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/0" name="CPU Total" canvasleft="82" canvastop="360" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/0" name="CPU Core #1" canvasleft="5" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/1" name="CPU Core #2" canvasleft="25" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/2" name="CPU Core #3" canvasleft="45" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/3" name="CPU Core #4" canvasleft="250" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/4" name="CPU Core #5" canvasleft="270" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/5" name="CPU Core #6" canvasleft="290" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/clock/1" name="CPU Core #1" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="360" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/2" name="CPU Core #2" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="380" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/3" name="CPU Core #3" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="400" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/4" name="CPU Core #4" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="420" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/5" name="CPU Core #5" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="440" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/6" name="CPU Core #6" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="460" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/0" name="Bus Speed" tb.height="23" tb.width="NaN" tb.canvasleft="314" tb.canvastop="480" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/intelcpu/1" name="Intel Xeon X5680" canvasleft="554" canvastop="250" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/intelcpu/1/load/1" name="CPU Core #1" canvasleft="460" canvastop="270" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/load/2" name="CPU Core #2" canvasleft="556" canvastop="270" height="100" width="137" visualsensortype="MerLANLib.Dashboarding.Dial90North" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/load/3" name="CPU Core #3" canvasleft="684" canvastop="270" height="102" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/load/4" name="CPU Core #4" canvasleft="460" canvastop="500" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/load/5" name="CPU Core #5" canvasleft="556" canvastop="510" height="100" width="137" visualsensortype="MerLANLib.Dashboarding.Dial90South" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/load/6" name="CPU Core #6" canvasleft="684" canvastop="500" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/load/0" name="CPU Total" canvasleft="540" canvastop="360" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/temperature/0" name="CPU Core #1" canvasleft="463" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/temperature/1" name="CPU Core #2" canvasleft="483" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/temperature/2" name="CPU Core #3" canvasleft="503" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/temperature/3" name="CPU Core #4" canvasleft="708" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/temperature/4" name="CPU Core #5" canvasleft="728" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/temperature/5" name="CPU Core #6" canvasleft="748" canvastop="366" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/1/clock/1" name="CPU Core #1" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="360" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/1/clock/2" name="CPU Core #2" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="380" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/1/clock/3" name="CPU Core #3" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="400" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/1/clock/4" name="CPU Core #4" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="420" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/1/clock/5" name="CPU Core #5" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="440" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/1/clock/6" name="CPU Core #6" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="460" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/1/clock/0" name="Bus Speed" tb.height="23" tb.width="NaN" tb.canvasleft="772" tb.canvastop="480" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/0" name="NVIDIA GeForce GTX 580" canvasleft="910" canvastop="250" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/0/temperature/0" name="GPU Core" canvasleft="1076" canvastop="372" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/fan/0" name="GPU" canvasleft="926" canvastop="520" height="NaN" width="NaN" visualsensortype="MerLANLib.Dashboarding.Odometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1100" tb.canvastop="370" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1100" tb.canvastop="390" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1100" tb.canvastop="410" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/0" name="GPU Core" canvasleft="924" canvastop="360" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1100" tb.canvastop="430" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1100" tb.canvastop="450" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/control/0" name="GPU Fan" canvasleft="920" canvastop="270" height="92" width="162" visualsensortype="MerLANLib.Dashboarding.Dial180North" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1100" tb.canvastop="470" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/1" name="NVIDIA GeForce GTX 580" canvasleft="1250" canvastop="250" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/1/temperature/0" name="GPU Core" canvasleft="1416" canvastop="372" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/fan/0" name="GPU" canvasleft="1266" canvastop="520" height="NaN" width="NaN" visualsensortype="MerLANLib.Dashboarding.Odometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1440" tb.canvastop="370" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1440" tb.canvastop="390" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1440" tb.canvastop="410" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/load/0" name="GPU Core" canvasleft="1264" canvastop="360" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1440" tb.canvastop="430" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1440" tb.canvastop="450" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/control/0" name="GPU Fan" canvasleft="1260" canvastop="270" height="92" width="162" visualsensortype="MerLANLib.Dashboarding.Dial180North" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1440" tb.canvastop="470" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/temperature/1" name="GPU Board" canvasleft="1434" canvastop="368.8" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/2" name="NVIDIA GeForce GTX 465" canvasleft="1590" canvastop="250" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/2/temperature/0" name="GPU Core" canvasleft="1756" canvastop="372" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/2/temperature/1" name="GPU Board" canvasleft="1776" canvastop="372" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/2/fan/0" name="GPU" canvasleft="1606" canvastop="520" height="NaN" width="NaN" visualsensortype="MerLANLib.Dashboarding.Odometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/2/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1800" tb.canvastop="370" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/2/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1800" tb.canvastop="390" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/2/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1800" tb.canvastop="410" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/2/load/0" name="GPU Core" canvasleft="1604" canvastop="360" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/2/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1800" tb.canvastop="430" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/2/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1800" tb.canvastop="450" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/2/control/0" name="GPU Fan" canvasleft="1600" canvastop="270" height="92" width="162" visualsensortype="MerLANLib.Dashboarding.Dial180North" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/2/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1800" tb.canvastop="470" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/3" name="NVIDIA GeForce GTX 480" canvasleft="1630" canvastop="590" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/3/temperature/0" name="GPU Core" canvasleft="1796" canvastop="712" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/3/temperature/1" name="GPU Board" canvasleft="1816" canvastop="712" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/3/fan/0" name="GPU" canvasleft="1646" canvastop="860" height="NaN" width="NaN" visualsensortype="MerLANLib.Dashboarding.Odometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/3/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1840" tb.canvastop="710" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/3/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1840" tb.canvastop="730" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/3/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1840" tb.canvastop="750" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/3/load/0" name="GPU Core" canvasleft="1644" canvastop="700" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/3/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1840" tb.canvastop="770" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/3/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1840" tb.canvastop="790" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/3/control/0" name="GPU Fan" canvasleft="1640" canvastop="610" height="92" width="162" visualsensortype="MerLANLib.Dashboarding.Dial180North" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/3/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1840" tb.canvastop="810" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+      </Hardwares>
+    </Computer>
+    <Computer ip="192.168.1.75" name="CHARLIESB1-PC" canvasleft="520" canvastop="610" height="23" width="NaN" enabled="True">
+      <Softwares>
+        <Software identifier="db7eed5a-4617-4a0f-b4ff-3b9439176fa8" name="www.google.com" type="Ping" canvasleft="2" canvastop="635" height="23" width="NaN" enabled="True" />
+      </Softwares>
+      <Hardwares>
+        <Hardware identifier="/mainboard" name="ASUS P8P67 EVO" enabled="False" />
+        <Hardware identifier="/intelcpu/0" name="Intel Core i7-2600K" canvasleft="142" canvastop="635" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/intelcpu/0/load/1" name="CPU Core #1" canvasleft="45" canvastop="635" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/2" name="CPU Core #2" canvasleft="296" canvastop="635" height="102" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/3" name="CPU Core #3" canvasleft="45" canvastop="725" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/4" name="CPU Core #4" canvasleft="296" canvastop="725" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/0" name="CPU Total" canvasleft="138" canvastop="660" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/0" name="CPU Core #1" canvasleft="5" canvastop="660" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/1" name="CPU Core #2" canvasleft="25" canvastop="660" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/2" name="CPU Core #3" canvasleft="380" canvastop="660" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/3" name="CPU Core #4" canvasleft="400" canvastop="660" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/clock/1" name="CPU Core #1" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="660" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/2" name="CPU Core #2" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="680" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/3" name="CPU Core #3" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="700" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/4" name="CPU Core #4" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="720" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/0" name="Bus Speed" tb.height="23" tb.width="NaN" tb.canvasleft="420" tb.canvastop="740" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/0" name="NVIDIA GeForce GTX 580" canvasleft="630" canvastop="635" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/0/temperature/0" name="GPU Core" canvasleft="860" canvastop="660" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/fan/0" name="GPU" canvasleft="580" canvastop="660" height="135" width="38" visualsensortype="MerLANLib.Dashboarding.DecadeVuMeter" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="660" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="680" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="700" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/0" name="GPU Core" canvasleft="618" canvastop="660" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="720" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="740" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/control/0" name="GPU Fan" canvasleft="778" canvastop="655" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="880" tb.canvastop="760" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/1" name="NVIDIA GeForce GTX 580" canvasleft="1090" canvastop="635" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/1/temperature/0" name="GPU Core" canvasleft="1320" canvastop="660" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/fan/0" name="GPU" canvasleft="1040" canvastop="660" height="135" width="38" visualsensortype="MerLANLib.Dashboarding.DecadeVuMeter" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1340" tb.canvastop="660" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1340" tb.canvastop="680" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1340" tb.canvastop="700" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/load/0" name="GPU Core" canvasleft="1078" canvastop="660" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1340" tb.canvastop="720" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1340" tb.canvastop="740" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/control/0" name="GPU Fan" canvasleft="1238" canvastop="655" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1340" tb.canvastop="760" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/hdd/1" name="WDC WD1002FAEX-00Z3A0" canvasleft="860" canvastop="796" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/hdd/1/temperature/0" name="HDD" tb.height="23" tb.width="NaN" tb.canvasleft="860" tb.canvastop="816" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+      </Hardwares>
+    </Computer>
+    <Computer ip="192.168.1.66" name="CJPORT12" canvasleft="600" canvastop="820" height="23" width="NaN" enabled="True">
+      <Hardwares>
+        <Hardware identifier="/mainboard" name="Dell 0KX412" enabled="False" />
+        <Hardware identifier="/intelcpu/0" name="Genuine Intel" canvasleft="140" canvastop="846" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/intelcpu/0/load/1" name="CPU Core #1" canvasleft="30" canvastop="870" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180West" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/2" name="CPU Core #2" canvasleft="274" canvastop="870" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/0" name="CPU Total" canvasleft="116" canvastop="870" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/0" name="CPU Core #1" canvasleft="5" canvastop="870" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/1" name="CPU Core #2" canvasleft="358" canvastop="870" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/clock/1" name="CPU Core #1" tb.height="23" tb.width="NaN" tb.canvasleft="380" tb.canvastop="870" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/2" name="CPU Core #2" tb.height="23" tb.width="NaN" tb.canvasleft="380" tb.canvastop="890" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/0" name="Bus Speed" tb.height="23" tb.width="NaN" tb.canvasleft="380" tb.canvastop="910" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/0" name="NVIDIA GeForce 8700M GT" canvasleft="590" canvastop="846" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/0/temperature/0" name="GPU Core" canvasleft="796" canvastop="870" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="820" tb.canvastop="870" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="820" tb.canvastop="890" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="820" tb.canvastop="910" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/0" name="GPU Core" canvasleft="550" canvastop="870" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="820" tb.canvastop="930" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="820" tb.canvastop="950" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/control/0" name="GPU Fan" canvasleft="710" canvastop="870" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="820" tb.canvastop="970" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/1" name="NVIDIA GeForce 8700M GT" canvasleft="1020" canvastop="846" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/1/temperature/0" name="GPU Core" canvasleft="1226" canvastop="870" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1250" tb.canvastop="870" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1250" tb.canvastop="890" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1250" tb.canvastop="910" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/load/0" name="GPU Core" canvasleft="980" canvastop="870" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1250" tb.canvastop="930" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1250" tb.canvastop="950" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/1/control/0" name="GPU Fan" canvasleft="1140" canvastop="870" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/1/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1250" tb.canvastop="970" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+      </Hardwares>
+    </Computer>
+    <Computer ip="192.168.1.5" name="CJSERV2" canvasleft="1494" canvastop="5" height="23" width="NaN" enabled="True">
+      <Hardwares>
+        <Hardware identifier="/mainboard" name="EVGA 121-BL-E756" enabled="False" />
+        <Hardware identifier="/intelcpu/0" name="Intel Core i7 965" canvasleft="1185" canvastop="30" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/intelcpu/0/load/1" name="CPU Core #1" canvasleft="1076" canvastop="30" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/2" name="CPU Core #2" canvasleft="1327" canvastop="30" height="102" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90NorthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/3" name="CPU Core #3" canvasleft="1076" canvastop="120" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthWest" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/4" name="CPU Core #4" canvasleft="1327" canvastop="120" height="100" width="100" visualsensortype="MerLANLib.Dashboarding.Dial90SouthEast" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/load/0" name="CPU Total" canvasleft="1169" canvastop="55" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/0" name="CPU Core #1" canvasleft="1036" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/1" name="CPU Core #2" canvasleft="1056" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/2" name="CPU Core #3" canvasleft="1411" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/temperature/3" name="CPU Core #4" canvasleft="1431" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/intelcpu/0/clock/1" name="CPU Core #1" tb.height="23" tb.width="NaN" tb.canvasleft="1451" tb.canvastop="55" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/2" name="CPU Core #2" tb.height="23" tb.width="NaN" tb.canvasleft="1451" tb.canvastop="75" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/3" name="CPU Core #3" tb.height="23" tb.width="NaN" tb.canvasleft="1451" tb.canvastop="95" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/4" name="CPU Core #4" tb.height="23" tb.width="NaN" tb.canvasleft="1451" tb.canvastop="115" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/intelcpu/0/clock/0" name="Bus Speed" tb.height="23" tb.width="NaN" tb.canvasleft="1451" tb.canvastop="135" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/nvidiagpu/0" name="NVIDIA GeForce GTS 450" canvasleft="1660" canvastop="30" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/nvidiagpu/0/temperature/0" name="GPU Core" canvasleft="1890" canvastop="55" height="135" width="30" visualsensortype="MerLANLib.Dashboarding.PlainThermometer" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/fan/0" name="GPU" canvasleft="1610" canvastop="55" height="135" width="38" visualsensortype="MerLANLib.Dashboarding.DecadeVuMeter" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/clock/0" name="GPU Core" tb.height="23" tb.width="NaN" tb.canvasleft="1860" tb.canvastop="205" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/1" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1860" tb.canvastop="225" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/clock/2" name="GPU Shader" tb.height="23" tb.width="NaN" tb.canvasleft="1860" tb.canvastop="245" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/0" name="GPU Core" canvasleft="1648" canvastop="55" height="160" width="160" visualsensortype="MerLANLib.Dashboarding.Dial360" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/1" name="GPU Memory Controller" tb.height="23" tb.width="NaN" tb.canvasleft="1860" tb.canvastop="265" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/load/2" name="GPU Video Engine" tb.height="23" tb.width="NaN" tb.canvasleft="1860" tb.canvastop="285" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+            <Sensor identifier="/nvidiagpu/0/control/0" name="GPU Fan" canvasleft="1808" canvastop="50" height="162" width="92" visualsensortype="MerLANLib.Dashboarding.Dial180East" enabled="True" textbox.hidden="True" sensor.hidden="False" />
+            <Sensor identifier="/nvidiagpu/0/load/3" name="GPU Memory" tb.height="23" tb.width="NaN" tb.canvasleft="1860" tb.canvastop="305" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/hdd/0" name="INTEL SSDSA2M160G2GC" canvasleft="1444" canvastop="194" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/hdd/0/level/0" name="Remaining life" tb.height="23" tb.width="NaN" tb.canvasleft="1444" tb.canvastop="214" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/hdd/1" name="ST31500343AS" canvasleft="1912" canvastop="55" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/hdd/1/temperature/0" name="HDD" tb.height="23" tb.width="NaN" tb.canvasleft="1912" tb.canvastop="75" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+        <Hardware identifier="/hdd/2" name="ST31500343AS" canvasleft="1912" canvastop="95" height="23" width="NaN" enabled="True">
+          <Sensors>
+            <Sensor identifier="/hdd/2/temperature/0" name="HDD" tb.height="23" tb.width="NaN" tb.canvasleft="1912" tb.canvastop="115" enabled="True" textbox.hidden="False" sensor.hidden="True" />
+          </Sensors>
+        </Hardware>
+      </Hardwares>
+    </Computer>
+  </Computers>
+</Config>
